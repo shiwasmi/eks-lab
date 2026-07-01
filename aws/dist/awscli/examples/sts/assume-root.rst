@@ -11,10 +11,10 @@ Output::
 
     {
         "Credentials": {
-            "SecretAccessKey": "9drTJvcXLB89EXAMPLELB8923FB892xMFI",
-            "SessionToken": "AQoXdzELDDY//////////wEaoAK1wvxJY12r2IrDFT2IvAzTCn3zHoZ7YNtpiQLF0MqZye/qwjzP2iEXAMPLEbw/m3hsj8VBTkPORGvr9jM5sgP+w9IZWZnU+LWhmg+a5fDi2oTGUYcdg9uexQ4mtCHIHfi4citgqZTgco40Yqr4lIlo4V2b2Dyauk0eYFNebHtYlFVgAUj+7Indz3LU0aTWk1WKIjHmmMCIoTkyYp/k7kUG7moeEYKSitwQIi6Gjn+nyzM+PtoA3685ixzv0R7i5rjQi0YE0lf1oeie3bDiNHncmzosRM6SFiPzSvp6h/32xQuZsjcypmwsPSDtTPYcs0+YN/8BRi2/IcrxSpnWEXAMPLEXSDFTAQAM6Dl9zR0tXoybnlrZIwMLlMi1Kcgo5OytwU=",
+            "SecretAccessKey": "",
+            "SessionToken": "",
             "Expiration": "2024-11-15T00:05:07Z",
-            "AccessKeyId": "ASIAJEXAMPLEXEG2JICEA"
+            "AccessKeyId": ""
         },
         "SourceIdentity": "Alice",
     }
